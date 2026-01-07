@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Content Sidebar Layout</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <aside class="sidebar">
+      <h2 class="logo">Artificial Intelligence</h2>
+      <nav class="nav-links">
+        <a href="#" onclick="loadPDF('pdfs/Introduction of AI.pdf')">📄 Introduction of AI</a>
+        <a href="#" onclick="loadPDF('pdfs/History of AI.pdf')">📄 History of AI</a>
+        <a href="#" onclick="loadPDF('pdfs/Foundation of AI.pdf')">📄 Foundation of AI</a>
+      </nav>
+    </aside>
+
+    <main class="content">
+      <div id="content-area">
+        <h1>Welcome!</h1>
+        <p>Select a PDF from the left to display it here.</p>
+      </div>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
